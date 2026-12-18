@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas Folded Atlas · 我们的圣诞立体书</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main id="stage">
+<div id="desk"></div><div id="forest"></div><canvas id="world"></canvas><canvas id="snow"></canvas>
+<header>
+<div class="cluster"><button aria-label="回到封面" id="home" class="pill inside"><i data-i="book"></i><span>回到封面</span></button><button class="pill" aria-label="编辑礼物" id="edit"><i data-i="pen"></i><span>编辑礼物</span></button><button class="pill" id="tour" aria-label="自动翻阅"><i data-i="tour"></i><span>自动翻阅</span></button></div>
+<div class="cluster"><button id="music" class="round" aria-label="开启音乐"><i data-i="music"></i></button><button id="full" class="round" aria-label="全屏"><i data-i="full"></i></button></div>
+</header>
+<div class="inside" id="heading"><small class="orn" id="roman"></small><h1></h1><p id="intro"></p></div>
+<button id="open" class="orn">拆开礼物</button>
+<footer class="inside">
+<button class="pill" id="wide"><i data-i="wide"></i>回看全景</button>
+<nav><button id="prev" class="round" aria-label="上一页"><i data-i="left"></i></button><div id="dots"></div><button id="next" class="round" aria-label="下一页"><i data-i="right"></i></button></nav>
+<button class="pill" id="action"><b>✦</b><span></span></button>
+</footer>
+</main>
+<div id="loading"><small class="orn">CHRISTMAS POST</small><p>正在装订立体书…</p></div>
+<dialog id="editor">
+<form id="form">
+<button type="button" class="close" aria-label="关闭">×</button>
+<small class="orn">NORTH POLE POST</small><h2>编辑圣诞礼物</h2>
+<div class="inputs"><label>收件人<input name="to" required maxlength="10"></label><label>署名<input name="from" required maxlength="10"></label></div>
+<div class="inputs"><label>纪念日期<input name="date" required type="date"></label><label>车票时间<input name="time" required type="time"></label></div>
+<label>写给对方的话<textarea name="msg" rows="4" required maxlength="200"></textarea></label>
+<div class="tune"><label>背景音乐<input id="audioFile" type="file" accept="audio/*"></label><button type="button" id="resetSong">恢复默认</button></div><div class="photoRow"><label id="choose"><img id="thumb" alt="照片预览"><span>选择合照</span><input id="picture" type="file" accept="image/*"></label><p>素材仅在本机处理。<br>导出后可将整本书发给对方。</p></div>
+<div class="actions"><button type="submit" name="save">保存并预览</button><button type="submit" name="export">导出礼物文件</button></div>
+<p id="feedback" role="status"></p>
+</form>
+</dialog>
+<dialog id="finale"><button class="close" aria-label="关闭">×</button><figure><img id="portrait" alt="纪念照"><figcaption></figcaption></figure>
+<article><small class="orn">CHRISTMAS POST</small><h3></h3><p id="note"></p><p id="sign"></p></article>
+<section><div><small>NORTH POLE EXPRESS</small><strong></strong></div><div>圣诞双人票<em></em></div><div><small>ADMIT</small>02</div></section>
+<button id="replay">再读一次 &nbsp; ↻</button></dialog>
+<script id="personal" type="application/json">null</script>
+<script id="assets" type="application/json">/*ASSETS*/</script>
+<!-- CREDITS -->
+<script>/*CODE*/</script>
+</body></html>
